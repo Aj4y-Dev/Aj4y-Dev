@@ -89,6 +89,10 @@ If you want to reach out to me about anything, be it some doubt or just to hango
 </a>
 <a href="https://www.linkedin.com/in/ajay-tamang-7814652a7/">
   <img align="left" alt="Linkedin" width="150" hight="100" src="https://github.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX/blob/master/assets/icons/linkedin.png" />
+</a>
+<a href="https://discord.com/users/980486882741850194">
+  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" height="50"/>
+</a>
 </br>
 </br>
 </br>
